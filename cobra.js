@@ -2,7 +2,7 @@ const cobra = {
     tamanho:10,
     comprimento:10,
     taxaCrescimento:100,
-    cor: "white",
+    cor: "purple",
     velocidade:2,
     direcao:"direita",
     x:[400],
