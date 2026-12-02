@@ -3,7 +3,7 @@ const placar = {
     altura:60,
     corFundo:"blue",
     corTexto:"white",
-    pontuacao:0,
+    pontuacao:10,
     nomeJogo:"Snake Game",
     desenhar(){
         ctx.fillStyle = this.corFundo;
