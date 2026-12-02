@@ -3,7 +3,7 @@ function inicioJogo(){
     placar.pontuacao=0;
     cobra.vida=3;
     cobra.cor="white";
-    cobra.velocidade=2;
+    cobra.velocidade=3;
     trilha.play();
     jogar();
 }
