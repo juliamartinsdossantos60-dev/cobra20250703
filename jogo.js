@@ -2,7 +2,7 @@ function inicioJogo(){
     placar.nomeJogo="Jogo da Cobra"
     placar.pontuacao=0;
     cobra.vida=3;
-    cobra.cor="white";
+    cobra.cor="puple";
     cobra.velocidade=3;
     trilha.play();
     jogar();
